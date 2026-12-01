@@ -1,10 +1,17 @@
-Sub2API OpenAI Cross-Upstream Encrypted Compaction Compatibility (Standalone Full Edition)
+Sub2API Solutions Collection (Redacted Open-Source Modules)
 
-This repository open-sources the complete, self-contained OpenAI encrypted
-content & compaction cross-upstream compatibility subsystem derived from
-Wei-Shaw/sub2api (https://github.com/Wei-Shaw/sub2api), licensed under the
-GNU Lesser General Public License v3.0 (LGPL-3.0).
+This repository open-sources standalone, self-contained enhancement modules
+derived from Wei-Shaw/sub2api (https://github.com/Wei-Shaw/sub2api), licensed
+under the GNU Lesser General Public License v3.0 (LGPL-3.0):
+
+1. encrypted-compaction/ — Cross-upstream OpenAI encrypted content & compaction
+   compatibility subsystem (format checks, producer tracking, preflight
+   degrade, two-stage recovery, and explicit /v1/responses/compact validation).
+2. cache-creation-simulation/ — Account-scoped OpenAI simulated cache creation
+   subsystem (explicit 1.25x pricing adjustment, response/audit metadata
+   disclosure, fail-closed zero-write-price guards, WS v2 hot refresh, and
+   operational maintenance tooling).
 
 All private business modules, production upstream domains, IP addresses,
-account identifiers, and credentials have been removed and replaced with
-RFC 2606 / RFC 5737 placeholders.
+account/group identifiers, internal paths, and credentials have been removed
+and replaced with RFC 2606 / RFC 5737 placeholders.
